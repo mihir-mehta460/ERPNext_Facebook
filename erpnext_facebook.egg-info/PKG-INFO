@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: erpnext_facebook
+Version: 0.0.1
+Summary: Facebook Lead Ads integration for ERPNext (leadgen -> Lead)
+Author: Generated
+Author-email: dev@example.com
+Requires-Dist: requests
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
+Dynamic: summary

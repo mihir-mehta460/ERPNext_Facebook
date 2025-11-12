@@ -1,0 +1,19 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include erpnext_facebook *.css
+recursive-include erpnext_facebook *.csv
+recursive-include erpnext_facebook *.html
+recursive-include erpnext_facebook *.ico
+recursive-include erpnext_facebook *.js
+recursive-include erpnext_facebook *.json
+recursive-include erpnext_facebook *.md
+recursive-include erpnext_facebook *.png
+recursive-include erpnext_facebook *.py
+recursive-include erpnext_facebook *.svg
+recursive-include erpnext_facebook *.txt
+recursive-exclude erpnext_facebook *.pyc
+

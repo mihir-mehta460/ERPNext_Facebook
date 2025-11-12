@@ -1,0 +1,20 @@
+{
+  "doctype": "DocType",
+  "name": "Facebook Settings",
+  "module": "ERPNext Facebook",
+  "custom": 0,
+  "fields": [
+    {"fieldname":"app_id","label":"App ID","fieldtype":"Data"},
+    {"fieldname":"app_secret","label":"App Secret","fieldtype":"Password"},
+    {"fieldname":"page_id","label":"Page ID","fieldtype":"Data"},
+    {"fieldname":"page_access_token","label":"Page Access Token","fieldtype":"Text"},
+    {"fieldname":"token_expires_on","label":"Token Expires On","fieldtype":"Datetime"},
+    {"fieldname":"webhook_verify_token","label":"Webhook Verify Token","fieldtype":"Data"},
+    {"fieldname":"enabled","label":"Enabled","fieldtype":"Check"}
+  ],
+  "permissions": [
+    {"role":"System Manager","read":1,"write":1,"create":1,"delete":1}
+  ],
+  "issingle": 1
+}
+
